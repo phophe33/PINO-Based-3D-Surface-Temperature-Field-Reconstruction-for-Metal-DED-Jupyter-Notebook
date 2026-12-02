@@ -53,6 +53,7 @@ pred_res = predict_frame(run_dir / "best.pt", case_id="case114", frame=799)
 - **作者**：Huaqing Zhang, Zhibin Zhao
 - **DOI**：[10.5281/zenodo.21549522](https://zenodo.org/records/21549522)
 
+**项目数据集已经上传至HuggingFace**：https://huggingface.co/datasets/phophe/DED-SideView2Thermal3D
 请将数据目录 `PINN-dataset` 放置在项目根目录下，或在调用 `get_config(..., dataset_root="你的数据路径")` 时手动指定路径。
 
 ---
@@ -105,5 +106,6 @@ Large dataset files are **not included** in this repository. The paired side-vie
 - **Source Dataset**: *A FLOW-3D AM Process-Map Thermal Field Dataset for Single-Track Directed Energy Deposition*
 - **Authors**: Huaqing Zhang, Zhibin Zhao
 - **DOI**: [10.5281/zenodo.21549522](https://zenodo.org/records/21549522)
-
+ 
+**The dataset has been uploaded to HuggingFace**:https://huggingface.co/datasets/phophe/DED-SideView2Thermal3D
 Place the prepared `PINN-dataset` folder under the project root, or pass a custom path via `get_config(..., dataset_root="/path/to/PINN-dataset")`.
